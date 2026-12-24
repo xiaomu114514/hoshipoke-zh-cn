@@ -1673,19 +1673,19 @@
           <div class="hp-zh-about-meta">
             <div><b>脚本版本：</b>v${escHtml(SCRIPT_VER)}（同步游戏版本）</div>
             <div><b>工具作者：</b>小木</div>
-            <div><b>哔哩哔哩：</b>小木zy</div>
-            <div><b>X (Twitter)：</b>@xiaomu_114514</div>
+            <div><b>哔哩哔哩：</b><a href="https://space.bilibili.com/294903274" target="_blank" rel="noopener noreferrer">小木zy</a></div>
+            <div><b>X (Twitter)：</b><a href="https://x.com/xiaomu_114514" target="_blank" rel="noopener noreferrer">@xiaomu_114514</a></div>
             <div><b>制作工具：</b>使用 Gemini Neon 协助编写</div>
             <div><b>项目地址：</b><a href="${REPO_URL}" target="_blank" rel="noopener noreferrer">${REPO_URL}</a></div>
           </div>
           <h4>致谢</h4>
-          <p>衷心感谢原作者 <b>CLOCKDRAW</b> 倾心制作了《ホシノカードゲーム ポケット》这款精彩的二次创作卡牌游戏。</p>
+          <p>衷心感谢制作社团 <b>CLOCKDRAW</b> 与原作者 <b>みすてる（<a href="https://x.com/kenzenmistelsub" target="_blank" rel="noopener noreferrer">@kenzenmistelsub</a>）</b> 倾心制作了《ホシノカードゲーム ポケット》这款精彩的二次创作卡牌游戏。</p>
           <h4>免责声明</h4>
           <ul>
-            <li>本工具仅为玩家自制的非官方免费开源汉化辅助脚本，与《蔚蓝档案》官方及游戏原作者 CLOCKDRAW 无任何隶属或合作关系。</li>
+            <li>本工具仅为玩家自制的非官方免费开源汉化辅助脚本，与《蔚蓝档案》官方、制作社团 CLOCKDRAW 及游戏原作者 @kenzenmistelsub 无任何隶属或合作关系。</li>
             <li>本工具仅对页面显示文本提供简体中文翻译与外置查阅框，不修改游戏核心卡牌规则与存档结构，不包含任何作弊功能，也不收集任何用户隐私数据。</li>
             <li>本工具完全免费，严禁任何形式的倒卖、付费分发或商业用途；因使用本工具产生的一切风险由使用者自行承担。</li>
-            <li>若游戏原作者或相关权利人认为本工具存在任何不妥之处，请通过上述 B站、X 或 GitHub 联系作者，核实后将第一时间下架并删除。</li>
+            <li>若游戏原作者 @kenzenmistelsub、CLOCKDRAW 或相关权利人认为本工具存在任何不妥之处，请通过上述 B站、X 或 GitHub 联系作者，核实后将第一时间下架并删除。</li>
           </ul>
         </div>
         <button type="button" class="hp-zh-btn sec hp-zh-close-btn">关闭</button>

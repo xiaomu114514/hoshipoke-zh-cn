@@ -1,17 +1,18 @@
 // ==UserScript==
 // @name         星野卡牌游戏 Pocket 简体中文汉化与外置翻译框（手机Edge油猴版）
+// @name:en      Hoshino Card Game Pocket (Hoshipoke) — Simplified Chinese Localization & Battle Translator
 // @namespace    https://github.com/xiaomu114514/hoshipoke-zh-cn
-// @version      1.0.0
+// @version      1.0.0.1
 // @description  为《ホシノカードゲーム ポケット》提供简体中文汉化、可拖动战斗外置翻译框、统一简体中文字体与手机 Edge 标签页直玩支持（作者：小木，使用 Gemini Neon 协助制作）。
+// @description:en Simplified Chinese localization, draggable external battle translator, unified SC font, and Mobile Edge tab play for Hoshino Card Game Pocket (by Xiaomu, assisted by Gemini Neon).
 // @author       小木
+// @license      MIT
 // @homepageURL  https://github.com/xiaomu114514/hoshipoke-zh-cn
 // @supportURL   https://github.com/xiaomu114514/hoshipoke-zh-cn/issues
 // @downloadURL  https://raw.githubusercontent.com/xiaomu114514/hoshipoke-zh-cn/main/hoshipoke-zh-cn.user.js
 // @updateURL    https://raw.githubusercontent.com/xiaomu114514/hoshipoke-zh-cn/main/hoshipoke-zh-cn.user.js
 // @match        https://mistelgoods.com/hoshipoke
 // @match        https://mistelgoods.com/hoshipoke/*
-// @match        http://localhost:8765/*
-// @match        http://127.0.0.1:8765/*
 // @run-at       document-start
 // @grant        none
 // ==/UserScript==
@@ -19,7 +20,7 @@
 (function () {
   'use strict';
 
-  const SCRIPT_VER = '1.0.0';
+  const SCRIPT_VER = '1.0.0.1';
   const REPO_URL = 'https://github.com/xiaomu114514/hoshipoke-zh-cn';
   const STORAGE_KEY = 'hoshipoke_zh_cn_cfg_v3';
   const DEFAULT_CFG = {

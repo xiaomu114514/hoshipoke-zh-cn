@@ -61,7 +61,7 @@ With a userscript manager (Tampermonkey / Violentmonkey / ScriptCat) installed, 
 - **`译` Floating Button**: Opens the external battle translator drawer (`Active Cards` / `Live Feed` / `Card Dex`).
 - **Live Translation Bar**: Tap to open the translator drawer, drag to reposition, or tap `×` to hide temporarily.
 
-> Note: Updates to this tool are infrequent, so it may not always stay immediately in sync with the latest version of the game.
+> Note: This tool was created primarily for personal use. Compatibility across all devices, browsers, or future game updates is not guaranteed, updates are infrequent, and ongoing maintenance is not promised—feel free to use it if you find it helpful.
 
 ---
 

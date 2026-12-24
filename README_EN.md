@@ -57,9 +57,11 @@ With a userscript manager (Tampermonkey / Violentmonkey / ScriptCat) installed, 
 
 ### On-Screen Controls
 
-- **`汉` Floating Button (semi-transparent, draggable)**: Opens settings to toggle inline translation, external battle box, draggable live bar, font unification, PWA gate bypass, rulebook quick reference, and the About dialog.
-- **`译` Floating Button (semi-transparent, draggable)**: Opens the external battle translator drawer (`Active Cards` / `Live Feed` / `Card Dex`).
-- **Live Translation Bar (semi-transparent, draggable)**: Drag to reposition anywhere on screen, tap to open the translator drawer, or tap `×` to hide temporarily.
+- **`汉` Floating Button**: Opens settings to toggle inline translation, external battle box, live translation bar, font unification, PWA gate bypass, rulebook quick reference, and the About dialog.
+- **`译` Floating Button**: Opens the external battle translator drawer (`Active Cards` / `Live Feed` / `Card Dex`).
+- **Live Translation Bar**: Tap to open the translator drawer, drag to reposition, or tap `×` to hide temporarily.
+
+> Note: Updates to this tool are infrequent, so it may not always stay immediately in sync with the latest version of the game.
 
 ---
 

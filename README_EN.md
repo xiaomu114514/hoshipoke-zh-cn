@@ -63,18 +63,10 @@ With a userscript manager (Tampermonkey / Violentmonkey / ScriptCat) installed, 
 
 ---
 
-## Versioning Convention
-
-- The script version stays synchronized with the game's version (currently `1.0.0`).
-- Additional tool revisions targeting the same game version append a patch suffix (e.g. `1.0.0` → `1.0.0.1` → `1.0.0.2`).
-- If a game release has no version number, the release date format is used (e.g. `26.12.25`, with same-day updates numbered `26.12.25.1`).
-
----
-
 ## Author & Contact
 
 - **Author**: 小木 (Xiaomu)
-- **Bilibili**: 小木zy
+- **Bilibili**: [小木zy](https://space.bilibili.com/294903274)
 - **X (Twitter)**: [@xiaomu_114514](https://x.com/xiaomu_114514)
 - **GitHub**: [xiaomu114514](https://github.com/xiaomu114514)
 - **Development Note**: Created with the assistance of **Gemini Neon**.
@@ -85,12 +77,12 @@ With a userscript manager (Tampermonkey / Violentmonkey / ScriptCat) installed, 
 
 ### Acknowledgements
 
-Sincere thanks to **CLOCKDRAW** for creating **Hoshino Card Game Pocket (ホシノカードゲーム ポケット)**, a wonderful fan-made *Blue Archive* card game. Please support the original creator!
+Sincere thanks to circle **CLOCKDRAW** and creator **Mistel ([@kenzenmistelsub](https://x.com/kenzenmistelsub))** for creating **Hoshino Card Game Pocket (ホシノカードゲーム ポケット)**, a wonderful fan-made *Blue Archive* card game. Please support the original creators!
 
 ### Disclaimer
 
-1. This project is an unofficial, free, open-source localization helper script created by a fan. It is **not** affiliated with, endorsed by, or connected to *Blue Archive* official rights holders or the game's creator **CLOCKDRAW**.
+1. This project is an unofficial, free, open-source localization helper script created by a fan. It is **not** affiliated with, endorsed by, or connected to *Blue Archive* official rights holders, circle **CLOCKDRAW**, or creator **[@kenzenmistelsub](https://x.com/kenzenmistelsub)**.
 2. This repository contains only the open-source userscript and documentation. It **does not host or redistribute any game source files, artwork, or audio assets**. All rights to the game belong to their respective owners.
 3. The script operates strictly on the browser presentation layer and external overlay. It does not alter core game rules or save formats, provides no cheats or automation, and collects zero user data.
 4. Released under the MIT License for free non-commercial use. Any commercial resale or paid redistribution is strictly prohibited. Use at your own discretion.
-5. **Takedown / Removal Request**: If **CLOCKDRAW** or any relevant rights holder finds this tool inappropriate or wishes for it to be removed, please contact me via **Bilibili (小木zy)**, **X (@xiaomu_114514)**, or a **GitHub Issue**, and I will promptly take down and delete this repository and script upon verification.
+5. **Takedown / Removal Request**: If **[@kenzenmistelsub](https://x.com/kenzenmistelsub)**, **CLOCKDRAW**, or any relevant rights holder finds this tool inappropriate or wishes for it to be removed, please contact me via **[Bilibili (小木zy)](https://space.bilibili.com/294903274)**, **[X (@xiaomu_114514)](https://x.com/xiaomu_114514)**, or a **GitHub Issue**, and I will promptly take down and delete this repository and script upon verification.

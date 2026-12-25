@@ -23,10 +23,11 @@ With a userscript manager (Tampermonkey / Violentmonkey / ScriptCat) installed, 
 1. **Comprehensive UI, Tutorial & Story Localization (Zero Gameplay Interference)**
    - Translates menus, buttons, all 6 tutorial chapters, pre/post-battle character scenes, home-screen character dialogues, missions, shop/gacha, deck builder, Trial Tower, Ranked/Room matches, replays, and settings.
    - Never mutates internal `window.CARD_DB` game logic data or save keys, keeping battle rules, AI heuristics, and save data 100% intact.
-2. **External Battle Translation Box & Zoomed-Card Overlay**
-   - When long-pressing any card during battle to zoom in, an external Chinese card-effect box automatically appears at the top (including live front/back syncing for Memorial Lobby cards).
-   - Tap the semi-transparent floating `译` button or the draggable live translation bar to open the 3-tab external drawer:
-     - **Active Cards (`本局卡牌`)**: Automatically detects visible cards in your hand, both battle slots, Memorial Lobby, and waiting rooms, listing full Chinese card effects at a glance.
+2. **External Battle Translator, Single-Card Peek & Effect-Trigger Popup**
+   - Peeking or zooming any single hand/field card during battle (`#handpeek` & `.bzoom`) automatically displays its complete Chinese card translation at the top (with live Memorial Lobby flip sync).
+   - When a card ability triggers or prompts during battle, a draggable card-effect popup automatically displays the full Chinese effect and hides automatically once finished.
+   - Tap the floating `译` button to open the 3-tab external drawer:
+     - **Active Cards (`本局卡牌`)**: Tap any individual hand or field card chip to view that single card's translation cleanly (or toggle "Expand All").
      - **Live Feed (`实时播报`)**: Translates active prompts, modal/tutorial text, and recent battle log entries (with optional original Japanese text comparison).
      - **Card Dex (`全卡图鉴`)**: Built-in searchable Chinese encyclopedia of all 63 cards.
    - You can also disable inline DOM translation in settings to use the script purely as an external translation box while keeping the original Japanese game screen untouched.
@@ -57,9 +58,9 @@ With a userscript manager (Tampermonkey / Violentmonkey / ScriptCat) installed, 
 
 ### On-Screen Controls
 
-- **`汉` Floating Button**: Opens settings to toggle inline translation, external battle box, live translation bar, font unification, PWA gate bypass, rulebook quick reference, and the About dialog.
-- **`译` Floating Button**: Opens the external battle translator drawer (`Active Cards` / `Live Feed` / `Card Dex`).
-- **Live Translation Bar**: Tap to open the translator drawer, drag to reposition, or tap `×` to hide temporarily.
+- **`汉` Floating Button**: Opens settings to toggle inline translation, external battle box, effect-trigger popup, unified SC font, PWA gate bypass, rulebook quick reference, and the About dialog.
+- **`译` Floating Button**: Opens the external battle translator drawer (single-card picker / expand all / Live Feed / Card Dex).
+- **Single-Card & Effect-Trigger Popups**: Automatically display complete Chinese card effects when peeking a single card or when a card ability activates; drag the title bar to reposition or tap `×` to dismiss.
 
 > Note: This tool was created primarily for personal use. Compatibility across all devices, browsers, or future game updates is not guaranteed, updates are infrequent, and ongoing maintenance is not promised—feel free to use it if you find it helpful.
 
